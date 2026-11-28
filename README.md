@@ -50,8 +50,3 @@ Feed verificado en tiempo real de sismos en Venezuela.
 </tr>
 </table>
 
-<div align="center">
-
-![Streak](https://github-readme-streak-stats-eight.vercel.app/?user=punkyyy01&theme=dark&hide_border=true)
-
-</div>
